@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx vite *)",
+      "Bash(where node *)",
+      "Bash(npm exec *)",
+      "Bash(npx --yes playwright-cli --help)",
+      "Bash(F:/nodejs/node.exe *)",
+      "Bash(npx --yes --package=@playwright/cli playwright-cli --help)"
+    ]
+  }
+}
